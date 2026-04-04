@@ -10,9 +10,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- 🔭 I’m currently working as a QD(Quant Develepor).
+- 🔭 I’m currently seeking job(Quantitative Developer or Rust related, base in Shenzhen, China).
 - 🌱 I’m currently learning English, Japanese and Franch.
-- 🤔 I'm interested in Rust, programe language theory and operating system theory.
+- 🤔 I'm interested in programe language theory and operating system theory.
 - 📫 How to reach me: yingmanwumen@foxmail.com
 
 <div align="center">
